@@ -1,0 +1,85 @@
+/* ServiceCard.css */
+.service-card {
+    min-width: 280px;
+    height: 400px;
+    border-radius: 16px;
+    overflow: hidden;
+    position: relative;
+    scroll-snap-align: center;
+    cursor: pointer;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.service-image-container {
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+.service-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.service-card:hover .service-image {
+    transform: scale(1.1);
+}
+
+.service-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(5, 27, 59, 0.95) 0%, rgba(5, 27, 59, 0.4) 60%, transparent 100%);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 2rem;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+.service-card:hover .service-overlay {
+    opacity: 1;
+}
+
+/* Optional: Show title partially if desired, but user asked for on-hover. 
+   We keep opacity 0 for full "on hover" effect as requested. */
+
+.service-content {
+    transform: translateY(20px);
+    transition: transform 0.4s ease;
+}
+
+.service-card:hover .service-content {
+    transform: translateY(0);
+}
+
+.service-icon-small {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    /* Animate icon slide up */
+    transform: translateY(20px);
+    transition: transform 0.4s ease 0.1s;
+    /* delay slightly */
+    display: inline-block;
+}
+
+.service-card:hover .service-icon-small {
+    transform: translateY(0);
+}
+
+.service-title {
+    color: var(--accent-gold);
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    font-family: var(--font-heading);
+}
+
+.service-desc {
+    color: var(--neutral-white);
+    font-size: 0.95rem;
+    line-height: 1.5;
+    opacity: 0.9;
+}

@@ -1,0 +1,137 @@
+{
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "packages": "Packages",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Premium Car Care Services",
+    "subtitle": "Deep Clean",
+    "description": "Experience the ultimate car wash and detailing services in Makkah. We bring your vehicle back to showroom condition.",
+    "cta": "Book Now",
+    "learnMore": "Learn More"
+  },
+  "services": {
+    "title": "Our Services",
+    "subtitle": "Comprehensive car care solutions for every need",
+    "carWash": {
+      "title": "Car Wash",
+      "description": "Professional exterior washing with premium products and techniques"
+    },
+    "waxing": {
+      "title": "Waxing & Polishing",
+      "description": "Restore your car's shine with our expert waxing and polishing service"
+    },
+    "perfumes": {
+      "title": "Car Perfumes",
+      "description": "Premium fragrances to keep your car smelling fresh and luxurious"
+    },
+    "tire": {
+      "title": "Tire Cleaning",
+      "description": "Deep cleaning and conditioning for your tires and wheels"
+    },
+    "engine": {
+      "title": "Engine Cleaning",
+      "description": "Professional engine bay cleaning and detailing"
+    },
+    "vacuum": {
+      "title": "Vacuum Cleaning Interior",
+      "description": "Thorough vacuuming of seats, carpets, and hard-to-reach areas"
+    },
+    "deepInterior": {
+      "title": "Deep Cleaning Interior",
+      "description": "Complete interior detailing including upholstery and dashboard"
+    }
+  },
+  "packages": {
+    "title": "Our Packages",
+    "subtitle": "Choose the perfect package for your car",
+    "currency": "SAR",
+    "perMonth": "/month",
+    "perYear": "/year",
+    "cta": "Select Package",
+    "selectPackage": "Select Package",
+    "basic": {
+      "name": "Basic Package",
+      "price": "35",
+      "features": [
+        "Exterior Car Wash",
+        "Waxing & Polishing",
+        "Tire Cleaning"
+      ]
+    },
+    "standard": {
+      "name": "Standard Package",
+      "price": "60",
+      "features": [
+        "Everything in Basic",
+        "Engine Cleaning",
+        "Battery Check",
+        "Vacuum Cleaning"
+      ]
+    },
+    "deep": {
+      "name": "Deep Clean Package",
+      "price": "100",
+      "features": [
+        "Everything in Standard",
+        "Interior Deep Clean",
+        "Perfuming",
+        "Glass Cleaning"
+      ]
+    },
+    "yearly": {
+      "name": "Premium Package",
+      "price": "1000",
+      "badge": "Best Value",
+      "features": [
+        "20 Basic Packages",
+        "8 Standard Packages",
+        "5 Deep Clean Packages",
+        "VIP Priority Support"
+      ]
+    }
+  },
+  "about": {
+    "title": "About Deep Line United Company",
+    "subtitle": "Your trusted partner in automotive care",
+    "mission": "Our Mission",
+    "missionText": "At Deep Line United Company, we are committed to providing exceptional car care services through our Deep Clean brand. We combine cutting-edge technology with skilled professionals to deliver results that exceed expectations.",
+    "vision": "Our Vision",
+    "visionText": "To be the leading car care service provider in Saudi Arabia, known for quality, reliability, and customer satisfaction.",
+    "values": "Our Values",
+    "quality": "Quality",
+    "qualityText": "We never compromise on the quality of our services and products",
+    "trust": "Trust",
+    "trustText": "Building lasting relationships through transparency and reliability",
+    "innovation": "Innovation",
+    "innovationText": "Constantly improving our methods and adopting new technologies"
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "Get in touch with our team",
+    "name": "Your Name",
+    "email": "Email Address",
+    "phone": "Phone Number",
+    "message": "Message",
+    "send": "Send Message",
+    "info": "Contact Information",
+    "address": "Address",
+    "addressText": "Al-Shauqiyah, Mecca, Saudi Arabia",
+    "hours": "Business Hours",
+    "hoursText": "Saturday - Thursday: 8:00 AM - 10:00 PM\nFriday: 2:00 PM - 10:00 PM"
+  },
+  "ctaSection": {
+    "title": "Ready to Give Your Car the Care It Deserves?",
+    "subtitle": "Book your appointment today and experience the Deep Clean difference",
+    "button": "Find Us Now"
+  },
+  "footer": {
+    "tagline": "Premium car care services you can trust",
+    "quickLinks": "Quick Links",
+    "followUs": "Follow Us",
+    "rights": "All rights reserved."
+  }
+}

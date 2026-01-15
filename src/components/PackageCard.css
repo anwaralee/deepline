@@ -1,0 +1,154 @@
+/* PackageCard.css */
+.package-tab-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1.5rem 2rem;
+    background-color: #F8F9FA;
+    border: 1px solid rgba(0, 0, 0, 0.05);
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    user-select: none;
+}
+
+.package-tab-row.active {
+    background-color: #0066CC;
+    color: #FFFFFF;
+    border-color: #0066CC;
+    transform: scale(1.02);
+    box-shadow: 0 10px 25px rgba(0, 102, 204, 0.2);
+    z-index: 2;
+}
+
+/* Label text */
+.pkg-tab-label {
+    font-size: 0.8rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 0.25rem;
+    opacity: 0.8;
+}
+
+.package-tab-row.active .pkg-tab-label {
+    opacity: 1;
+}
+
+/* Price */
+.pkg-tab-left {
+    min-width: 180px;
+}
+
+.pkg-tab-price-wrap {
+    display: flex;
+    align-items: baseline;
+    gap: 4px;
+}
+
+.pkg-tab-currency {
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+.sar-symbol-icon {
+    font-size: 1.2rem;
+    /* Match currency size for alignment */
+    line-height: 1;
+    vertical-align: baseline;
+}
+
+.pkg-tab-price {
+    font-size: 2.2rem;
+    font-weight: 800;
+    line-height: 1;
+}
+
+.pkg-tab-period {
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    opacity: 0.6;
+}
+
+/* Features */
+.pkg-tab-middle {
+    flex: 2;
+    padding: 0 1.5rem;
+}
+
+.pkg-tab-features {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+}
+
+.pkg-tab-features li {
+    font-size: 0.85rem;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 500;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.pkg-tab-check {
+    color: #0066CC;
+}
+
+.package-tab-row.active .pkg-tab-check {
+    color: #FFFFFF;
+}
+
+/* Button */
+.btn-pkg-action {
+    background-color: #0066CC;
+    color: #FFFFFF;
+    border: none;
+    padding: 0.75rem 1.25rem;
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border-radius: 4px;
+}
+
+.package-tab-row.active .btn-pkg-action {
+    background-color: #FFFFFF;
+    color: #0066CC;
+}
+
+.btn-pkg-action:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Responsive */
+@media (max-width: 991px) {
+    .package-tab-row {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+        padding: 1.5rem;
+    }
+
+    .pkg-tab-middle {
+        padding: 0;
+        width: 100%;
+    }
+
+    .pkg-tab-right {
+        width: 100%;
+    }
+
+    .btn-pkg-action {
+        width: 100%;
+    }
+}
